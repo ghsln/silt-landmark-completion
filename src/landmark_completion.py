@@ -162,7 +162,10 @@ def compare(completion, classifiers, data_dir, output_dir, device):
             mask[:, list(selected)] = True
             if rate and (torch.count_nonzero(clip[mask]) or not torch.equal(clip[~mask], reference[~mask])):
                 raise ValueError(f"{condition} data does not match the expected test mask")
-            completed = completion.complete(clip, mask) if rate else clip
+            # The model finds hidden landmarks from the input itself (zero in every frame).
+            # The known test mask above is used only to check the data and score errors.
+            detected = (clip == 0).all(dim=-1).all(dim=0).expand_as(mask)
+            completed = completion.complete(clip, detected) if rate else clip
 
             if rate:
                 targets = mask & originally_observed(reference)
