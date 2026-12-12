@@ -7,6 +7,12 @@ This project asks how SiLT, a transformer that recognises signs from MediaPipe h
 
 All four test conditions (clean, 10%, 20% and 30% masked) use the same 258 test clips. SiLT and its code come from the paper cited in [Citation and credits](#citation-and-credits).
 
+## Method
+
+![A: SiLT trained with landmark masking. B: a completion network fills in missing landmarks before the baseline SiLT.](out-img/architecture.png)
+
+Red-bordered boxes mark the components added in this work. SiLT is from Luna-Jiménez et al. (see [Citation and credits](#citation-and-credits)).
+
 ## Results (top-1 test accuracy)
 
 | Test set | Baseline SiLT | Baseline + completion | Mask-trained SiLT | Mask-trained + completion |
