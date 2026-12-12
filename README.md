@@ -175,6 +175,9 @@ SiLT and the code this project builds on come from:
 - The baseline code of that work is [SPOTER](https://github.com/matyasbohacek/spoter).
 - The code is under the MIT License (see [LICENSE](LICENSE)). The datasets have their own licences.
 
+<details>
+<summary>BibTeX</summary>
+
 ```bibtex
 @inproceedings{10.1145/3577190.3614143,
 author = {Luna-Jim\'{e}nez, Cristina and Gil-Mart\'{\i}n, Manuel and Kleinlein, Ricardo and San-Segundo, Rub\'{e}n and Fern\'{a}ndez-Mart\'{\i}nez, Fernando},
@@ -193,3 +196,5 @@ location = {Paris, France},
 series = {ICMI '23}
 }
 ```
+
+</details>
