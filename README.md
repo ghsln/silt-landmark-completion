@@ -40,7 +40,6 @@ All four test conditions (clean, 10%, 20% and 30% masked) use the same 258 test 
 ├── out-img/                           metrics, confusion matrices, charts, training_curves/
 ├── training-logs/                     logs of the baseline and mask-trained runs
 ├── requirements/                      torch.txt (PyTorch) and models.txt (other packages)
-├── original_paper/                    logs, plots and weights from the original paper
 └── archive/                           executed training notebook, partial run log, baseline-only evaluation
 ```
 

@@ -17,3 +17,5 @@ out-img/WLASL100_landmark_completion_jupyter/
 inputs/WLASL100/MediaPipe_data/x-y/WLASL100_train.csv
 inputs/WLASL100/MediaPipe_data/x-y/WLASL100_val.csv
 out-checkpoints/reproduced_*/
+
+original_paper/
