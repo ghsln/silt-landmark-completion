@@ -1,0 +1,65 @@
+Starting 350-epoch WLASL100 SiLT masked training.
+Using model ownModelwquery
+Starting WLASL100_SiLT_masked20...
+
+
+Total files Train:  1441
+Total files Validation:  338
+[1] TRAIN  loss: 4.674498958991073 acc: 0.023578363384188627
+[1] VALIDATION  acc: 0.023668639053254437
+
+Total files Train:  1441
+Total files Validation:  338
+[2] TRAIN  loss: 4.4132900487698725 acc: 0.027739251040221916
+[2] VALIDATION  acc: 0.04437869822485207
+
+Total files Train:  1441
+Total files Validation:  338
+[3] TRAIN  loss: 4.284836885667873 acc: 0.02565880721220527
+[3] VALIDATION  acc: 0.03254437869822485
+
+Total files Train:  1441
+Total files Validation:  338
+[4] TRAIN  loss: 4.198287412462221 acc: 0.03744798890429958
+[4] VALIDATION  acc: 0.05325443786982249
+
+Total files Train:  1441
+Total files Validation:  338
+[5] TRAIN  loss: 4.061340188434484 acc: 0.054785020804438284
+[5] VALIDATION  acc: 0.04437869822485207
+
+Total files Train:  1441
+Total files Validation:  338
+[6] TRAIN  loss: 3.935345106333205 acc: 0.056865464632454926
+[6] VALIDATION  acc: 0.0650887573964497
+
+Total files Train:  1441
+Total files Validation:  338
+[7] TRAIN  loss: 3.811956918438 acc: 0.0638002773925104
+[7] VALIDATION  acc: 0.08875739644970414
+
+Total files Train:  1441
+Total files Validation:  338
+[8] TRAIN  loss: 3.714055506928453 acc: 0.08321775312066575
+[8] VALIDATION  acc: 0.09763313609467456
+
+Total files Train:  1441
+Total files Validation:  338
+[9] TRAIN  loss: 3.6442649350417637 acc: 0.08529819694868239
+[9] VALIDATION  acc: 0.10946745562130178
+
+Total files Train:  1441
+Total files Validation:  338
+[10] TRAIN  loss: 3.587201200518628 acc: 0.09778085991678225
+[10] VALIDATION  acc: 0.09171597633136094
+
+Total files Train:  1441
+Total files Validation:  338
+[11] TRAIN  loss: 3.506535884618098 acc: 0.11234396671289876
+[11] VALIDATION  acc: 0.10059171597633136
+
+Total files Train:  1441
+Total files Validation:  338
+[12] TRAIN  loss: 3.443880412515754 acc: 0.11165048543689321
+[12] VALIDATION  acc: 0.10355029585798817
+

@@ -1,0 +1,19 @@
+.venv/
+.runtime/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+# Notebook and retraining outputs
+out-training/
+out-img/jupyter_runs/
+out-img/notebook_evaluation/
+out-img/reproduced_*/
+out-img/WLASL100_landmark_completion_jupyter/
+
+# Large training data (about 175 MB). Not needed to evaluate the saved models.
+inputs/WLASL100/MediaPipe_data/x-y/WLASL100_train.csv
+inputs/WLASL100/MediaPipe_data/x-y/WLASL100_val.csv
+out-checkpoints/reproduced_*/
