@@ -23,8 +23,9 @@ Red-bordered boxes mark the components added in this work. SiLT is from Luna-Jim
 | 30% masked | 11.63% | 50.39% | 48.06% | 43.41% |
 
 - Completion is skipped on clean clips, so those columns match their direct results.
-- Baseline SiLT with completion scores highest in all three masked conditions. The plain baseline is best on clean clips.
+- Baseline SiLT with completion scores highest in all three masked conditions. On clean clips the baseline is best, with or without completion.
 - With 258 clips, one clip is about 0.39 percentage points, so small gaps should be read with care.
+- Our baseline reaches 60.08%, compared with 62.79% reported in the original paper. The original code reports the checkpoint with the highest test accuracy, while we chose the model on validation data and tested it once, so the figures are not directly comparable.
 
 [Accuracy chart](out-img/WLASL100_landmark_completion/accuracy_comparison.png) | [Classification metrics](out-img/WLASL100_landmark_completion/classification_metrics.csv) | [Reconstruction metrics](out-img/WLASL100_landmark_completion/reconstruction_metrics.csv) | [Baseline vs mask-trained metrics](out-img/WLASL100_SiLT_masked20_evaluation/metrics.csv)
 
